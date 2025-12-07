@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Memory Wall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Login Section -->
+    <section id="login-section">
+        <h2>🔐 Đăng nhập</h2>
+        <input type="text" id="username" placeholder="Tên đăng nhập">
+        <input type="password" id="password" placeholder="Mật khẩu">
+        <button id="login-btn">Đăng nhập</button>
+    </section> 
+
+    <!-- Memory Wall chỉ hiện khi đã đăng nhập -->
+    <div id="wall" style="display: none;" >
+        <header>
+            <h1>🔥 MEMORY WALL — A2k23 🔥</h1>
+            <p>Upload ảnh/video • Gửi thư ẩn danh • Time Capsule</p>
+        </header>
+
+        <section id="upload-section">
+            <h2>📤 Upload kỉ niệm của bạn</h2>
+
+            <input type="file" id="media-input" accept="image/*, video/*">
+            <textarea id="caption-input" placeholder="Caption..."></textarea>
+
+            <label class="row">
+                <input type="checkbox" id="anonymous-check" checked>
+                Ẩn danh
+            </label>
+
+            <label class="row">
+                Hẹn ngày mở (Time Capsule):
+                <input type="date" id="open-date">
+            </label>
+
+            <button id="upload-btn">Đăng lên</button>
+        </section>
+
+        <section id="feed-section">
+            <h2>🖼️ Memory Feed</h2>
+            <div id="feed"></div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
